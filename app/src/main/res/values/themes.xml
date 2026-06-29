@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PP" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/admin_blue</item>
+        <item name="colorSecondary">@color/admin_purple</item>
+        <item name="android:statusBarColor">@color/admin_blue</item>
+    </style>
+
+    <style name="Theme.PP" parent="Base.Theme.PP" />
+
+    <style name="RoundedCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">32dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="android:layout_margin">10dp</item>
+    </style>
+</resources>
